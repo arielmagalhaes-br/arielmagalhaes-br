@@ -10,7 +10,7 @@
 - 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no **Senac Pernambuco**.
 - 🌱 Atualmente explorando o universo do desenvolvimento **[Front-end/Back-end]** e aprimorando minhas habilidades em tecnologias modernas.
 - 🚀 Buscando minha primeira oportunidade profissional (estágio ou júnior ) para aplicar meu conhecimento e contribuir com projetos inovadores.
-- 🤔 Tenho interesse em áreas como **[Inteligência Artificial, Segurança da Informação, Desenvolvimento Mobile, etc.]**.
+- 🤔 Tenho interesse em áreas como **Inteligência Artificial, Segurança da Informação, Desenvolvimento Mobile, etc.**.
 
 ---
 
